@@ -1,7 +1,7 @@
 ## Arsal Khan
 Senior Product Designer · Healthcare UX
 
-I design health products that ask at the right moment, then get out of the way. I lead product design for UnitedHealth Group's pharmacy experience at ibex, and I build my design systems in code.
+I design health products that ask at the right moment, then get out of the way. I lead product design for healthcare products at ibex, and I build my design systems in code.
 
 **Design systems**
 - [Oakline design system](https://github.com/arsalkhan/oakline-design-system): health plan app, live in [Storybook](https://arsalk.com/oakline-design-system/)
